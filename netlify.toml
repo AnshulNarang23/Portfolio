@@ -1,0 +1,22 @@
+# Netlify Configuration File
+# Automatically configures Netlify builds for Vite + React + TypeScript
+
+[build]
+  # The directory containing the package.json and source code
+  base = ""
+
+  # The command to execute to build your project
+  command = "npm run build"
+
+  # The directory containing the built static files to deploy
+  publish = "dist"
+
+[build.processing]
+  # Automatically optimize images and bundle assets for faster load times
+  skip_processing = false
+
+[[redirects]]
+  # Redirect all routes to index.html for Single-Page Application (SPA) compatibility
+  from = "/*"
+  to = "/index.html"
+  status = 200
